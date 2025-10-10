@@ -45,7 +45,7 @@ img {
   margin: 0 auto;
   border: none;
   background: #f3f3f3;
-  transition: background 0.5s ease; color 0.5s ease
+  transition: background 0.5s ease, color 0.5s ease;
 
 }
 .dark-mode .container {
@@ -56,7 +56,7 @@ img {
 .profile {
   display: flex;
   flex-wrap: wrap;
-  justify-content:center
+  justify-content:center;
   align-items: center;
   gap: 20px;
   margin: 30px;
@@ -92,7 +92,7 @@ h1{
   border: 2px #b3b3b3 solid;
   border-radius: 4px;
   height: 15px;
-  margin:auto 0:auto
+  margin: auto 0 auto;
   transition: transform 0.2s ease;
 }
 
