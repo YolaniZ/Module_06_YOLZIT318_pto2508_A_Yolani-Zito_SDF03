@@ -32,10 +32,6 @@ body {
   background: #f3f3f3;
   transition: background 0.5s ease, color 0.5s ease;
 }
-.dark-mode .container {
-  background-color: black;
-  color: white;
-}
 
 .profile {
   display: flex;
@@ -119,7 +115,7 @@ p {
 }
 /* End Of Profile Section */
 
-/* Galley Section */
+/* Gallery Section */
 
 .gallery {
   display: grid;
@@ -200,7 +196,8 @@ p {
     transform: rotate(0deg);
   }
 
-  100% {
-    transform: rotate(360deg);
+    100% {
+      transform: rotate(360deg);
+    }
   }
-}
+
