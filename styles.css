@@ -14,21 +14,12 @@ body {
     font-family: Arial, sans-serif;
     background-color: #fafafa;
     color: #262626;
-  
-}
-.dark-mode {
-  background-color: #070707;
-  color: white;
-  border-top: 4px solid #000000;
-}
-
-img {
-  display: block;
-  object-fit: cover;
-  height: 300px;
-  width: 200px;
-}
-
+    {
+      .container {
+        width: 90 ;
+        max-width: 935px;
+        margin: 20px auto;
+      }
 
 /*Profile Section*/
 
