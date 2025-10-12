@@ -120,10 +120,8 @@ h1{
 
 .profile-stats ul {
   display: flex;
-  justify-content: space-evenly;
   list-style: none;
-  font-size: 1em;
-  padding: 0;
+  margin-top: 10px;
 }
 
 span {
